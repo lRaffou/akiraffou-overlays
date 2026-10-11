@@ -61,7 +61,7 @@ body{background:radial-gradient(ellipse at 70% 55%,#1c202a,#09121b 70%);display:
       return {name:event.sender || event.name, label:'SUB OFFERT', lead:'Merci', note:recipient ? `Un sub offert à ${recipient}.` : 'Merci pour ce sub offert !', image:SUB_IMAGE};
     }
     const months = count(event.amount);
-    return {name:event.name || event.displayName, label:months > 1 ? 'RESUB' : 'NOUVEAU SUB', lead:'Merci', note:months > 1 ? `${months} mois ensemble. Merci pour ta fidélité !` : 'Merci pour ton soutien, bienvenue dans l’équipage !', image:SUB_IMAGE};
+    return {name:event.name || event.displayName, label:months > 1 ? 'RESUB' : 'NOUVEAU SUB', lead:'Merci', note:months > 1 ? `${months} mois ensemble. Merci pour ta fidélité !` : 'Merci pour ton soutien ❤️', image:SUB_IMAGE};
   }
   function chime() {
     if (!soundEnabled || volume <= 0) return;
