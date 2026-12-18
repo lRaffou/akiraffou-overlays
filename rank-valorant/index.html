@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://media.valorant-api.com; font-src 'self'; connect-src https://*.workers.dev; base-uri 'none'; form-action 'none'">
+  <title>Valorant Rank Overlay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main hidden class="overlay" aria-live="polite" aria-label="Rang Valorant">
+    <section class="rank-card">
+      <div class="rank-icon-wrap">
+        <img id="rank-icon" alt="Emblème du rang" hidden>
+        <span id="rank-fallback">◆</span>
+      </div>
+      <div class="rank-info">
+        <div class="rank-line"><strong id="rank">Chargement</strong><span id="rr">— RR</span></div>
+        <div class="record"><span id="wins">0</span> Win / <span id="losses">0</span> Lose</div>
+      </div>
+      <img class="player-card" id="player-card" alt="Player card Valorant" hidden>
+    </section>
+    <div class="last-match" id="last-match">
+      <div class="last-match-content">
+        <span>Last Match:</span><strong id="change">—</strong>
+      </div>
+    </div>
+  </main>
+  <div id="error" class="error" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
